@@ -61,7 +61,7 @@ export default function Melika() {
       <div className="order-1 flex justify-center md:order-2">
 
         <Image
-          src="/gallery/melika.jpg"
+          src="/gallery/Melika.jpg"
           alt="Melika AmeliMojarad"
           width={420}
           height={520}

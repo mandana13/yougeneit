@@ -404,7 +404,7 @@ export default function Home() {
       />
 
       <Image
-        src="/gallery/figure4.jpg"
+        src="/gallery/figure4.JPG"
         alt="Scientific Figure 4"
         width={700}
         height={500}
