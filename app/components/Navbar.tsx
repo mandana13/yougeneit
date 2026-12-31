@@ -18,7 +18,7 @@ export default function Navbar() {
         <div className="hidden items-center gap-8 text-sm text-gray-700 md:flex">
 
           <a
-            href="#research"
+            href="/#research"
             className="transition hover:text-blue-600"
           >
             Research
@@ -26,7 +26,7 @@ export default function Navbar() {
 
 
           <a
-            href="#publications"
+            href="/#publications"
             className="transition hover:text-blue-600"
           >
             Publications
@@ -34,15 +34,17 @@ export default function Navbar() {
 
 
           <a
-            href="#about"
+            href="/mandana"
             className="transition hover:text-blue-600"
           >
-            About
+            Mandana
           </a>
 
 
+          <a href="/melika" className="transition hover:text-blue-600">Melika</a>
+
           <a
-            href="#contact"
+            href="/#contact"
             className="rounded-full bg-blue-600 px-5 py-2 text-white transition hover:bg-blue-700"
           >
             Contact

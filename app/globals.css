@@ -37,3 +37,9 @@ body {
   animation: gradient 8s ease infinite;
 
 }
+html { scroll-behavior: smooth; }
+:root { --background: #f3f7f4; --foreground: #10231f; }
+main { background: var(--background) !important; }
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; }
+#research, #publications, #gallery { background: var(--background); border-top: 1px solid #10231f22; }
+nav { background: #f3f7f4ee !important; }
